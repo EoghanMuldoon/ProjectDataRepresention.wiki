@@ -9,7 +9,7 @@ the create will add to the database and save it there
 The Edit will alter the info in the database
 ![](https://github.com/EoghanMuldoon/ProjectDataRepresention/blob/master/Images%20for%20Wiki/Edit.PNG)
 You can Search between name title and genre 
-![](https://github.com/EoghanMuldoon/ProjectDataRepresention/blob/master/Images%20for%20Wiki/CSearch.PNG)
+![](https://github.com/EoghanMuldoon/ProjectDataRepresention/blob/master/Images%20for%20Wiki/Search.PNG)
 It give you back the result and use the delete and edit buttons to change it
 Capital case doesn't matter and don't need to write full title. If there multi-able genre you can search by one doesn't have to be both.
-![](https://github.com/EoghanMuldoon/ProjectDataRepresention/blob/master/Images%20for%20Wiki/Search.PNG)
+https://github.com/EoghanMuldoon/ProjectDataRepresention/blob/master/Images%20for%20Wiki/SearchWithStuff.PNG
