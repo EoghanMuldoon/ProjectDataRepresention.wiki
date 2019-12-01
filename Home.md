@@ -1,5 +1,5 @@
 The home game is my Student Id and my name.
-
+![](https://github.com/EoghanMuldoon/ProjectDataRepresention/blob/master/Images%20for%20Wiki/Capture.PNG)
 
 The read using mongoDB and get the info there and display
 
